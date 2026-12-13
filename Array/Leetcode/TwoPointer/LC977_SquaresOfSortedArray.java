@@ -1,9 +1,6 @@
+package Leetcode.TwoPointer;
 
-package Leetcode;
-
-public class LC977_SquaresOfSortedArray {
-
-    /*
+/*
  * Problem: Squares of a Sorted Array
  * LeetCode: 977
  * Difficulty: Easy
@@ -29,6 +26,11 @@ public class LC977_SquaresOfSortedArray {
  * Time Complexity: O(n)
  * Space Complexity: O(n)
  */
+ 
+import java.util.Arrays;
+
+public class LC977_SquaresOfSortedArray {
+
     public int[] sortedSquares(int[] nums) {
 
         int left = 0;
@@ -56,4 +58,19 @@ public class LC977_SquaresOfSortedArray {
 
         return ans;
     }
+
+    public static void main(String[] args) {
+
+        LC977_SquaresOfSortedArray obj =
+                new LC977_SquaresOfSortedArray();
+
+        int[] nums = {-4, -1, 0, 3, 10};
+
+        int[] result = obj.sortedSquares(nums);
+
+        System.out.println("Sorted Squares: "
+                + Arrays.toString(result));
+    }
 }
+
+//output :->Sorted Squares: [0, 1, 9, 16, 100]
