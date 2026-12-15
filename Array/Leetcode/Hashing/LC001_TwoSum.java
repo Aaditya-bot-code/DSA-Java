@@ -1,7 +1,7 @@
-package Leetcode;
-import java.util.HashMap;
+package Leetcode.Hashing;
 
-class LC001_TwoSum {
+import java.util.HashMap;
+import java.util.Arrays;
 
     /*
  * Problem: Two Sum
@@ -32,6 +32,9 @@ class LC001_TwoSum {
  * Time Complexity: O(n)
  * Space Complexity: O(n)
  */
+ 
+public class LC001_TwoSum {
+
     public int[] twoSum(int[] nums, int target) {
 
         HashMap<Integer, Integer> map = new HashMap<>();
@@ -50,4 +53,18 @@ class LC001_TwoSum {
 
         return new int[]{};
     }
+
+    public static void main(String[] args) {
+
+        LC001_TwoSum obj = new LC001_TwoSum();
+
+        int[] nums = {2, 7, 11, 15};
+        int target = 9;
+
+        int[] result = obj.twoSum(nums, target);
+
+        System.out.println("Indices: " + Arrays.toString(result));
+    }
 }
+//output :->Indices: [0, 1]
+
